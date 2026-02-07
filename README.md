@@ -2,7 +2,7 @@
 
 A high-performance, physics-based puzzle game where you lead a crew of talented raccoons on a mission to reclaim their stolen cookies. 
 
-🚀 **Play it now:** [www.FlavorShot.netlify.app/](https://www.FlavorShot.netlify.app/)
+🚀 **Play it now:** (https://flavorshot.netlify.app/)
 
 ---
 
